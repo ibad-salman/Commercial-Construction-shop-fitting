@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 5%;
+    --foreground: 0 0% 95%;
+
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 120 100% 61%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 120 100% 61%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 120 100% 61%;
+
+    --radius: 0.25rem;
+
+    --neon-glow: 0 0 10px hsl(120 100% 61% / 0.5), 0 0 30px hsl(120 100% 61% / 0.2);
+    --neon-glow-strong: 0 0 10px hsl(120 100% 61% / 0.7), 0 0 40px hsl(120 100% 61% / 0.3), 0 0 80px hsl(120 100% 61% / 0.1);
+
+    --sidebar-background: 0 0% 5%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 120 100% 61%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 0 0% 12%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 120 100% 61%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .neon-text {
+    text-shadow: var(--neon-glow);
+  }
+
+  .neon-text-strong {
+    text-shadow: var(--neon-glow-strong);
+  }
+
+  .neon-border {
+    box-shadow: var(--neon-glow);
+  }
+
+  .neon-border-strong {
+    box-shadow: var(--neon-glow-strong);
+  }
+
+  .text-gradient-neon {
+    background: linear-gradient(135deg, hsl(120 100% 61%), hsl(120 80% 45%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
